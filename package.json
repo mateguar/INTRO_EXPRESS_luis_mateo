@@ -2,7 +2,7 @@
   "name": "intro_express",
   "version": "1.0.0",
   "description": "SANTIAGO BUITRAGO GOYENECHE",
-  "types": "module",
+  "type": "module",
   "main": "index.js",
   "scripts": {
     "dev": "node --watch app.js",
@@ -19,10 +19,8 @@
     "type": "git",
     "url": "git+https://github.com/sanlith340-droid/INTRO_EXPRESS_SANTIAGO_BUITRAGO_GOYENECHE.git"
   },
-  "type": "commonjs",
   "bugs": {
     "url": "https://github.com/sanlith340-droid/INTRO_EXPRESS_SANTIAGO_BUITRAGO_GOYENECHE/issues"
   },
-  "homepage": "https://github.com/sanlith340-droid/INTRO_EXPRESS_SANTIAGO_BUITRAGO_GOYENECHE#readme",
-  "devDependencies": {}
+  "homepage": "https://github.com/sanlith340-droid/INTRO_EXPRESS_SANTIAGO_BUITRAGO_GOYENECHE#readme"
 }

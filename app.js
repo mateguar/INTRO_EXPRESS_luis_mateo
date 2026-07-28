@@ -35,3 +35,35 @@ app.get("/clientes/:id",(req,res)=>{
     const id = req.params.id
     res.send(`<h3> Soy cliente </h3>${id}`)
 })
+
+//Nuevos endpoints de taller sin internet 
+
+app.get("/Producto/:Categoria", (req, res) => {
+    const Categoria = req.params.Categoria;
+
+    res.send(`<h3>Hola cliente</h3>
+              <p>La Categoria de tu producto es: ${Categoria}</p>`);
+});
+
+app.get("/Producto/:Categoria/:id", (req, res) => {
+    const id = req.params.id;
+     const Categoria = req.params.Categoria;
+
+    res.send(`<h3>Hola cliente</h3>
+              <p>La Categoria de tu producto es:${Categoria} ID:${id}</p>`);
+});
+
+app.get("/libros/:ISBN", (req, res) => {
+    const ISBN = req.params.ISBN;
+
+    res.send(`<h3>Hola cliente</h3>
+              <p>Tu ISBN es:${ISBN}</p>`);
+});
+
+
+
+
+app.listen(puerto,()=>{
+    console.log(`Servidor htpp://localhost:${puerto}
+        htpp://localhost:3030${puerto}`);
+})
