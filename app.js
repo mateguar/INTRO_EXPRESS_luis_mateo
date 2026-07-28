@@ -5,7 +5,7 @@ import express from "express"; //ES
 import "dotenv/config"
 
 const app = express()
-const puerto = process.env.PORT || 3000;
+const puerto = process.env.PORT || 3030;
 
 app.get("/",(req,res)=>{
     res.send("Hola  3407180 del SENA")
