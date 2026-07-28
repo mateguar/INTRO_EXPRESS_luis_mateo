@@ -49,3 +49,18 @@ app.get("/saludo/:nombre",(req,res)=>{
 }) 
 
 PRODUCTOS/LACTEOS?FECHAV=28/07/2026&MARCA=ABCD123
+
+
+*.jsonlista_pro[
+    {id,nombre,cantidad,categoria}
+    {id,nombre,cantidad,categoria}
+    {id,nombre,cantidad,categoria}
+]
+
+*.jsonlista_libro[
+    {id,ISBN,titulo,autor}
+    {id,ISBN,titulo,autor}
+    {id,ISBN,titulo,autor}
+]
+
+ordeb asc 
