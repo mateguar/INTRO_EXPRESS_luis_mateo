@@ -61,6 +61,42 @@ app.get("/libros/:ISBN", (req, res) => {
 });
 
 
+// LISTAS EN EXPRESS Y NAVEGACION DE RUTAS  
+
+app.get("/productos/:categoria", (req, res) => {
+
+    const categoria = req.params.categoria;
+    const fechaV = req.query.fechaV;
+    const marca = req.query.marca;
+
+    res.send(`
+        <h2>Información del Producto</h2>
+        <p><strong>Categoría:</strong> ${categoria}</p>
+        <p><strong>Fecha de Vencimiento:</strong> ${fechaV}</p>
+        <p><strong>Marca:</strong> ${marca}</p>
+    `);
+
+});
+
+// ejemplo: http://localhost:3030/productos/lacteos?fechaV=28/07/2026&marca=ABCD123
+
+app.get("/libro/:ISBN", (req, res) => {
+
+    const ISBN = req.params.ISBN;
+    const titulo = req.query.titulo;
+    const autor = req.query.autor;
+
+    res.send(`
+        <h2>Información del Libro</h2>
+        <p><strong>ISBN:</strong> ${ISBN}</p>
+        <p><strong>Título:</strong> ${titulo}</p>
+        <p><strong>Autor:</strong> ${autor}</p>
+    `);
+
+});
+
+// ejemplo:http://localhost:3030/libro/9781234567890?titulo=El%20Principito&autor=Antoine%20de%20Saint-Exupery
+
 
 
 app.listen(puerto,()=>{
