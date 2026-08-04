@@ -22,5 +22,6 @@
   "bugs": {
     "url": "https://github.com/sanlith340-droid/INTRO_EXPRESS_SANTIAGO_BUITRAGO_GOYENECHE/issues"
   },
-  "homepage": "https://github.com/sanlith340-droid/INTRO_EXPRESS_SANTIAGO_BUITRAGO_GOYENECHE#readme"
+  "homepage": "https://github.com/sanlith340-droid/INTRO_EXPRESS_SANTIAGO_BUITRAGO_GOYENECHE#readme",
+  "devDependencies": {}
 }
