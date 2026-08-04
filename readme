@@ -66,4 +66,4 @@ PRODUCTOS/LACTEOS?FECHAV=28/07/2026&MARCA=ABCD123
 ordeb asc 
 
 res.send() es un método de Express.js que sirve para enviar una respuesta al navegador 
-o al cliente. Una vez que se ejecuta res.send(), la petición termina.
+o al cliente. Una vez que se ejecuta res.send(), la petición termina..
