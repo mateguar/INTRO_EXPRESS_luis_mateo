@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nombre": "anuela",
+    "correo": "ana@gmail.com",
+    "imagen": "url"
+  },
+  {
+    "id": 2,
+    "nombre": "dana",
+    "correo": "dana@gmail.com",
+    "imagen": "url"
+  },
+  {
+    "id": 3,
+    "nombre": "ana",
+    "correo": "ana@gmail.com",
+    "imagen": "url"
+  },
+  {
+    "id": 4,
+    "nombre": "camila",
+    "correo": "camila@gmail.com",
+    "imagen": "url"
+  }
+]
